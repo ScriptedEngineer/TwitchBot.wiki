@@ -1,1 +1,1 @@
-Welcome to the TwitchBot wiki!
+Удалите эту страницу она лишняя!!!!!!!!!!!!!1
